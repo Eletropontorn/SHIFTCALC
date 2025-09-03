@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eletroponto - Projeto</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <div class="container">
+    <img src="logo.png" alt="Logo Eletroponto" class="logo">
+    <h1>Cálculo de Jornadas</h1>
+
+    <table id="jornada">
+      <thead>
+        <tr>
+          <th>Turno</th>
+          <th>Entrada</th>
+          <th>Saída</th>
+          <th>Normais</th>
+          <th>Noturnas</th>
+          <th>Norm + Not</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Turno 1</td>
+          <td><input type="time" id="entrada0"></td>
+          <td><input type="time" id="saida0"></td>
+          <td><span id="normais0">00:00</span></td>
+          <td><span id="noturnas0">00:00</span></td>
+          <td><span id="total0">00:00</span></td>
+        </tr>
+        <tr>
+          <td>Turno 2</td>
+          <td><input type="time" id="entrada1"></td>
+          <td><input type="time" id="saida1"></td>
+          <td><span id="normais1">00:00</span></td>
+          <td><span id="noturnas1">00:00</span></td>
+          <td><span id="total1">00:00</span></td>
+        </tr>
+        <tr>
+          <td>Turno 3</td>
+          <td><input type="time" id="entrada2"></td>
+          <td><input type="time" id="saida2"></td>
+          <td><span id="normais2">00:00</span></td>
+          <td><span id="noturnas2">00:00</span></td>
+          <td><span id="total2">00:00</span></td>
+        </tr>
+        <tr>
+          <td>Turno 4</td>
+          <td><input type="time" id="entrada3"></td>
+          <td><input type="time" id="saida3"></td>
+          <td><span id="normais3">00:00</span></td>
+          <td><span id="noturnas3">00:00</span></td>
+          <td><span id="total3">00:00</span></td>
+        </tr>
+        <tr>
+          <td>Turno 5</td>
+          <td><input type="time" id="entrada4"></td>
+          <td><input type="time" id="saida4"></td>
+          <td><span id="normais4">00:00</span></td>
+          <td><span id="noturnas4">00:00</span></td>
+          <td><span id="total4">00:00</span></td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3"><strong>Totais</strong></td>
+          <td><strong id="totalNormais">00:00</strong></td>
+          <td><strong id="totalNoturnas">00:00</strong></td>
+          <td><strong id="totalGeral">00:00</strong></td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <div class="noturno-config">
+      <label for="inicioNoturno">Período Noturno:</label>
+      <input type="time" id="inicioNoturno" value="22:00">
+      <span>até</span>
+      <input type="time" id="fimNoturno" value="05:00">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+  <footer>
+    Desenvolvido por <a href="https://www.eletropontorn.com.br/" target="_blank">Eletroponto - Tecnologia em Ponto e Acesso</a>
+  </footer>
+</body>
+</html>
